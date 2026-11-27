@@ -1,0 +1,9 @@
+ticker,name,share_price,diluted_shares,total_debt,cash,minority_interest,revenue_ltm,revenue_ntm,ebitda_ltm,ebitda_ntm,ebit_ntm,eps_ntm,revenue_growth_ntm,include
+ALPH,Alpha Flow Systems,67.36,215.0,3100,950,40,6850,7290,1440,1575,1180,3.95,0.064,1
+BRCK,Brickline Controls,46.50,340.0,4200,1300,0,8900,9350,1690,1820,1310,2.62,0.051,1
+CRSM,Crestmoor Automation,105.28,98.0,1650,420,25,3650,3990,820,910,735,6.45,0.093,1
+DLTA,Deltaview Instruments,37.68,410.0,5600,900,110,10400,10800,1770,1865,1290,1.98,0.038,1
+EMBR,Ember Motion,23.48,180.0,980,210,0,2050,2240,390,440,330,1.41,0.092,1
+FJRD,Fjord Precision,53.44,155.0,1450,380,15,3900,4120,760,815,610,3.12,0.056,1
+GRNT,Granite Fluid Tech,26.80,265.0,2750,600,60,5100,5300,850,890,640,1.72,0.039,1
+HLIX,Helix Robotics,169.92,62.0,500,1150,0,2350,2900,410,560,470,5.95,0.234,0

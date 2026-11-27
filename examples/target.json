@@ -1,0 +1,18 @@
+{
+  "name": "Northwind Industrials (illustrative)",
+  "currency": "USD",
+  "share_price": 27.40,
+  "week52_low": 22.10,
+  "week52_high": 31.80,
+  "diluted_shares": 182.0,
+  "total_debt": 1150.0,
+  "cash": 320.0,
+  "minority_interest": 45.0,
+  "revenue_ltm": 2450.0,
+  "revenue_ntm": 2646.0,
+  "ebitda_ltm": 495.0,
+  "ebitda_ntm": 542.4,
+  "ebit_ntm": 431.3,
+  "eps_ntm": 1.45,
+  "dcf_range": [24.0, 33.9]
+}
